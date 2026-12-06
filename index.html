@@ -4,358 +4,236 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>びわ湖大花火大会 2026 チケット｜席種・お申込み</title>
-<meta name="description" content="2026年8月6日（木）開催、びわ湖大花火大会の有料観覧席チケット案内。席種・料金・申込方法・注意事項をまとめています。">
-<meta name="theme-color" content="#070a17">
+<meta name="description" content="びわ湖大花火大会 2026 オフィシャルチケット。2026年8月6日（木）19:30-20:30予定、滋賀県営大津港沖水面一帯。席種・お申込み、申込方法、注意事項。">
+<meta name="theme-color" content="#1b2246">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="びわ湖花火">
-<meta property="og:title" content="びわ湖大花火大会 2026 チケット">
-<meta property="og:description" content="2026.08.06 THU 19:30–20:30 滋賀県営大津港沖水面一帯">
-<meta property="og:type" content="website">
+<meta property="og:title" content="びわ湖大花火大会 2026">
+<meta property="og:description" content="2026年8月6日（木）19:30-20:30予定 滋賀県営大津港沖水面一帯">
+<meta property="og:image" content="img/fw-wide.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<a class="skip" href="#seats">席種・お申込みへ移動</a>
-
-<!-- ============ HEADER ============ -->
-<header class="hdr" id="hdr">
-  <a class="hdr__logo" href="#top" aria-label="びわ湖大花火大会 2026 トップへ">
-    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="16" r="2.2"/><g class="rays"><path d="M20 4v6M20 22v6M8 16h6M26 16h6M11.5 7.5l4 4M24.5 20.5l4 4M28.5 7.5l-4 4M15.5 20.5l-4 4"/></g><path class="wave" d="M4 33c4-2.5 8-2.5 12 0s8 2.5 12 0 6-2 8-1"/></svg>
-    <span><b>BIWAKO</b> <em class="mid">HANABI </em><i>2026</i></span>
-  </a>
-  <nav class="hdr__nav" aria-label="ページ内">
-    <a href="#seats">席種</a>
-    <a href="#flow">申込方法</a>
-    <a href="#sales">販売情報</a>
-    <a href="#notes">注意事項</a>
-    <a href="#faq">FAQ</a>
-    <a href="#offline">オフライン</a>
-  </nav>
-  <a class="hdr__cta" href="#seats">チケット購入<span aria-hidden="true">→</span></a>
-  <button class="hdr__menu" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="メニュー"><span></span><span></span></button>
-</header>
-
-<div class="drawer" id="drawer" hidden>
-  <nav aria-label="メニュー">
-    <a href="#seats"><em>01</em>席種・お申込み</a>
-    <a href="#map"><em>02</em>会場マップ</a>
-    <a href="#flow"><em>03</em>申込方法</a>
-    <a href="#sales"><em>04</em>販売情報</a>
-    <a href="#notes"><em>05</em>注意事項</a>
-    <a href="#faq"><em>06</em>よくあるご質問</a>
-    <a href="#offline"><em>07</em>オフラインで使う</a>
-    <a href="#contact"><em>08</em>お問い合わせ</a>
-  </nav>
-  <a class="btn btn--ember btn--block" href="#seats">席種を選んでチケットを購入</a>
+<!-- fixed night sky (all sizes) -->
+<div class="sky" aria-hidden="true">
+  <canvas id="sky"></canvas>
+  <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span><span class="star s4"></span>
 </div>
 
-<main id="top">
+<!-- ======== LEFT (desktop) ======== -->
+<aside class="pane-l" aria-label="お知らせ">
+  <p class="catch">
+    <span class="catch__1">びわ湖大花火大会</span>
+    <i class="catch__line" aria-hidden="true"></i>
+    <span class="catch__2">2026年8月6日（木）</span>
+  </p>
+  <div class="news">
+    <p class="vlabel">（&nbsp;販売情報&nbsp;）</p>
+    <a class="news__card" href="#sales">
+      <span class="news__img"><img src="img/fw-card.jpg" alt="" width="800" height="560" loading="lazy"></span>
+      <span class="news__date">2026.05.23</span>
+      <span class="news__ttl">一般発売<br>受付期間：2026年5月23日(土)10:00</span>
+      <span class="ulink">詳細はこちら<i class="arw"></i></span>
+    </a>
+  </div>
+</aside>
 
-<!-- ============ HERO ============ -->
-<section class="hero" aria-labelledby="heroTitle">
-  <canvas class="hero__sky" id="sky" aria-hidden="true"></canvas>
-  <div class="hero__grain" aria-hidden="true"></div>
+<!-- ======== RIGHT MENU (desktop) / DRAWER (mobile) ======== -->
+<nav class="pane-r" id="menu" aria-label="メニュー">
+  <p class="pane-r__label" aria-hidden="true">(&nbsp;Menu&nbsp;)</p>
+  <ul class="gnav">
+    <li><a href="#top">TOP<i class="arw"></i></a></li>
+    <li><a href="#overview">大会概要<i class="arw"></i></a></li>
+    <li><a href="#seats">席種・お申込み<i class="arw"></i></a></li>
+    <li><a href="#sales">販売情報<i class="arw"></i></a></li>
+    <li><a href="#map">会場マップ<i class="arw"></i></a></li>
+    <li><a href="#flow">申込方法<i class="arw"></i></a></li>
+    <li><a href="#notes">注意事項<i class="arw"></i></a></li>
+    <li><a href="#faq">よくあるご質問<i class="arw"></i></a></li>
+  </ul>
+  <ul class="subnav">
+    <li><a href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">抽選応募履歴</a></li>
+    <li><a href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">購入履歴（マイチケット）</a></li>
+    <li><a href="#contact">お問い合わせ</a></li>
+    <li><a href="guide.html">オフラインで使う</a></li>
+  </ul>
+  <p class="pane-r__note">びわ湖大花火大会コールセンター<br><a href="tel:05055363944">050-5536-3944</a>（平日10:00-17:00）</p>
+  <span class="pane-r__vline" aria-hidden="true"></span>
+  <a class="paren-cta" href="#seats">
+    <b>チケット購入</b>
+    <span>お申込みはこちら<i class="arw"></i></span>
+  </a>
+</nav>
 
-  <div class="hero__inner">
-    <p class="hero__kicker mono"><span class="dot"></span>OFFICIAL TICKET / 有料観覧席</p>
-    <h1 class="hero__title" id="heroTitle">
-      <span class="hero__en" aria-hidden="true"><span>BIWAKO</span><span>GRAND</span><span>FIREWORKS</span></span>
-      <span class="hero__ja">びわ湖大花火大会<small>2026</small></span>
-    </h1>
+<!-- mobile rail -->
+<div class="rail">
+  <button class="rail__menu" id="menuBtn" aria-controls="menu" aria-expanded="false" aria-label="メニュー"><span class="o">(&nbsp;Menu&nbsp;)</span><span class="x">×</span></button>
+  <span class="rail__line" aria-hidden="true"></span>
+  <a class="rail__cta" href="#seats"><b>チケット購入</b><span>お申込みはこちら</span><i class="arw arw--v"></i></a>
+</div>
 
-    <div class="hero__info">
-      <dl class="hero__date">
-        <dt class="mono">DATE</dt>
-        <dd><b>08.06</b><span>THU</span></dd>
-        <dt class="mono">TIME</dt>
-        <dd class="hero__time">19:30<i>—</i>20:30<small>予定</small></dd>
-      </dl>
-      <p class="hero__venue"><span class="mono">VENUE</span>滋賀県営大津港沖水面一帯</p>
-      <div class="hero__ctas">
-        <a class="btn btn--ember btn--lg" href="#seats">
-          <span>席種を選んでチケットを購入</span><span class="btn__arr" aria-hidden="true">→</span>
-        </a>
-        <a class="btn btn--ghost" href="#quick">購入までの流れ</a>
-      </div>
-      <p class="hero__note">会場内での観覧には、チケットが必要です。</p>
+<!-- gold circle -->
+<a class="gold" href="#seats" id="gold"><b>チケット購入</b><span>こちらから</span><i class="arw"></i></a>
+
+<!-- ======== CENTER COLUMN ======== -->
+<main class="col" id="top">
+
+  <!-- HERO -->
+  <section class="hero" data-fw-tap>
+    <i class="streak k1" aria-hidden="true"></i><i class="streak k2" aria-hidden="true"></i><i class="streak k3" aria-hidden="true"></i>
+    <div class="hero__in">
+      <p class="hero__en">BIWAKO FIREWORKS</p>
+      <h1 class="hero__logo">びわ湖大花火大会</h1>
+      <p class="hero__year">2026</p>
+      <p class="hero__date"><span class="pr" aria-hidden="true">(</span><span class="hero__d"><b>8</b>月<b>6</b>日<small>(木)</small></span><span class="pr" aria-hidden="true">)</span></p>
+      <p class="hero__time">開催時間 <b>19:30-20:30</b><small>予定</small></p>
     </div>
-  </div>
+    <p class="hero__tag">滋賀県営大津港沖水面一帯</p>
+    <svg class="wave" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 90 2, 170 4, 250 26 S 360 52, 400 38 L400 60 L0 60Z" fill="currentColor"/><path d="M0 34 C 100 10, 180 14, 260 36 S 360 58, 400 50" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="5"/></svg>
+  </section>
 
-  <p class="hero__tap mono" aria-hidden="true">TAP THE SKY</p>
-  <a class="hero__scroll mono" href="#overview" aria-label="下へスクロール"><span>SCROLL</span></a>
-</section>
+  <!-- OVERVIEW -->
+  <section class="sec" id="overview">
+    <header class="ttl"><h2><span class="ttl__en">OVERVIEW</span><span class="ttl__ja">大会概要</span></h2></header>
+    <figure class="arch"><img src="img/fw-arch.jpg" alt="" width="800" height="1000" loading="lazy"></figure>
+    <dl class="ov">
+      <div><dt>開催日</dt><dd>2026年8月6日（木）</dd></div>
+      <div><dt>開催時間</dt><dd>19:30-20:30予定</dd></div>
+      <div><dt>会場</dt><dd>滋賀県営大津港沖水面一帯</dd></div>
+      <div><dt>主催</dt><dd>びわ湖大花火大会実行委員会</dd></div>
+    </dl>
+    <div class="center"><a class="ulink" href="#seats">席種・お申込み<i class="arw"></i></a></div>
+  </section>
 
-<!-- ============ OVERVIEW ============ -->
-<section class="overview" id="overview" aria-labelledby="ovTitle">
-  <h2 class="sr" id="ovTitle">大会概要</h2>
-  <div class="overview__grid">
-    <div><span class="mono">開催日</span><p>2026年8月6日（木）</p></div>
-    <div><span class="mono">開催時間</span><p>19:30-20:30予定</p></div>
-    <div><span class="mono">会場</span><p>滋賀県営大津港沖水面一帯</p></div>
-    <div><span class="mono">主催</span><p>びわ湖大花火大会実行委員会</p></div>
-  </div>
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker__track">
-      <span>マヂかシート</span><span>プレミアS席</span><span>エグゼクティブシート</span><span>カップル席</span><span>台船正面席</span><span>カメラ指定席</span><span>2Fテラス眺望席</span><span>６名用桟敷席</span><span>柳ヶ崎ヨットハーバー 枡席</span><span>ラグジュアリーシート</span>
-      <span>マヂかシート</span><span>プレミアS席</span><span>エグゼクティブシート</span><span>カップル席</span><span>台船正面席</span><span>カメラ指定席</span><span>2Fテラス眺望席</span><span>６名用桟敷席</span><span>柳ヶ崎ヨットハーバー 枡席</span><span>ラグジュアリーシート</span>
-    </div>
-  </div>
-</section>
+  <!-- SEATS -->
+  <section class="sec sec--seats" id="seats">
+    <i class="streak k4" aria-hidden="true"></i>
+    <header class="ttl"><h2><span class="ttl__en">SEAT TYPE</span><span class="ttl__ja">席種・お申込み</span></h2></header>
+    <p class="lead">各先行販売以降、席種が追加となる可能性がございます。予めご了承ください。<br>下記価格は、ダイナミックプライシング適用前の基準価格となります。最新価格は購入画面でご確認ください。</p>
 
-<!-- ============ QUICK FLOW ============ -->
-<section class="quick" id="quick" aria-labelledby="quickTitle">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">00 / HOW TO BUY</p>
-      <h2 class="sec-head__title" id="quickTitle"><span class="en">3 STEPS</span>チケット購入まで、3ステップ。</h2>
-    </header>
-    <ol class="quick__steps">
-      <li>
-        <span class="quick__n">1</span>
-        <h3>dアカウントを用意する</h3>
-        <p>お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br><small>※dアカウントはドコモ回線契約者以外でもご登録が可能です。</small></p>
-        <a class="link-arrow" href="https://id.smt.docomo.ne.jp/src/index.html" target="_blank" rel="noopener">dアカウント登録（無料）<span>↗</span></a>
-      </li>
-      <li>
-        <span class="quick__n">2</span>
-        <h3>席種を選ぶ</h3>
-        <p>人数・予算・観覧スタイルから絞り込み。各席の「購入」ボタンから販売サイトへ進みます。</p>
-        <a class="link-arrow" href="#seats">席種一覧を見る<span>↓</span></a>
-      </li>
-      <li>
-        <span class="quick__n">3</span>
-        <h3>電子チケットを受け取る</h3>
-        <p>一部席種を除き、全て電子チケットでの受取りになります。引き取り方法はチケプラ特設ページよりご確認ください。</p>
-        <a class="link-arrow" href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ<span>↗</span></a>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ SEATS ============ -->
-<section class="seats" id="seats" aria-labelledby="seatsTitle">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">01 / SEAT TYPE</p>
-      <h2 class="sec-head__title" id="seatsTitle"><span class="en">SEATS</span>席種・お申込み</h2>
-      <p class="sec-head__lead">各先行販売以降、席種が追加となる可能性がございます。予めご了承ください。<br>下記価格は、ダイナミックプライシング適用前の基準価格となります。最新価格は購入画面でご確認ください。</p>
-    </header>
-
-    <div class="finder" role="region" aria-label="席種の絞り込み">
-      <div class="finder__row">
-        <span class="finder__label mono">WHO</span>
-        <div class="chips" id="chipWho" role="group" aria-label="人数・目的">
-          <button class="chip is-on" data-who="all" aria-pressed="true">すべて</button>
-          <button class="chip" data-who="solo" aria-pressed="false">ひとり・少人数</button>
-          <button class="chip" data-who="pair" aria-pressed="false">ペア</button>
-          <button class="chip" data-who="group" aria-pressed="false">グループ</button>
-          <button class="chip" data-who="camera" aria-pressed="false">撮影したい</button>
-          <button class="chip" data-who="access" aria-pressed="false">車椅子</button>
-        </div>
-      </div>
-      <div class="finder__row">
-        <span class="finder__label mono">BUDGET</span>
-        <div class="chips" id="chipBudget" role="group" aria-label="予算（1枚・1組あたり）">
-          <button class="chip is-on" data-budget="all" aria-pressed="true">指定なし</button>
-          <button class="chip" data-budget="10000" aria-pressed="false">〜1万円</button>
-          <button class="chip" data-budget="30000" aria-pressed="false">〜3万円</button>
-          <button class="chip" data-budget="999999" data-min="30001" aria-pressed="false">3万円〜</button>
-        </div>
-      </div>
-      <div class="finder__row finder__row--end">
-        <label class="toggle"><input type="checkbox" id="onlyPerks"><span></span>飲み放題・特典つき</label>
-        <label class="sort">
-          <span class="mono">SORT</span>
-          <select id="sortSel" aria-label="並び替え">
-            <option value="rec">おすすめ順</option>
-            <option value="low">価格の安い順</option>
-            <option value="high">価格の高い順</option>
-          </select>
-        </label>
-      </div>
-      <p class="finder__count" aria-live="polite"><b id="seatCount">0</b> 席種を表示中</p>
+    <div class="tabs" role="group" aria-label="席種の絞り込み" id="tabs">
+      <button class="is-on" data-f="all" aria-pressed="true">すべて</button>
+      <button data-f="pair" aria-pressed="false">ペア</button>
+      <button data-f="group" aria-pressed="false">グループ</button>
+      <button data-f="camera" aria-pressed="false">カメラ</button>
+      <button data-f="u10000" aria-pressed="false">〜10,000円</button>
     </div>
 
-    <h3 class="seat-group">販売中の席種</h3>
-    <div class="seat-grid" id="seatGrid"></div>
-    <p class="seat-empty" id="seatEmpty" hidden>条件に合う席種がありません。<button class="link-btn" id="resetFilter">条件をリセット</button></p>
+    <h3 class="sub">販売中の席種</h3>
+    <div class="seats" id="seatList"></div>
 
-    <details class="soldout">
-      <summary><span>完売・受付終了の席種を見る（<b id="soldCount">0</b>席種）</span><i aria-hidden="true"></i></summary>
-      <div class="seat-grid seat-grid--sold" id="soldGrid"></div>
+    <details class="sold">
+      <summary>完売席種を見る（<span id="soldCount">0</span>席種）</summary>
+      <div class="seats seats--sold" id="soldList"></div>
     </details>
+  </section>
 
-    <div class="seat-help">
-      <p><span class="mono">MY TICKET</span>申し込み内容はdチケットサイト内にてご確認いただけます。</p>
-      <div class="seat-help__links">
-        <a class="btn btn--line" href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">抽選応募履歴を確認 ↗</a>
-        <a class="btn btn--line" href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">購入履歴（マイチケット） ↗</a>
-      </div>
+  <!-- SALES -->
+  <section class="sec" id="sales">
+    <header class="ttl"><h2><span class="ttl__en">SALES INFORMATION</span><span class="ttl__ja">販売情報</span></h2></header>
+
+    <div class="tate">
+      <figure class="orb orb--a"><img src="img/fw-circle1.jpg" alt="" width="800" height="800" loading="lazy"></figure>
+      <p class="tate__txt">会場内での観覧には、チケットが必要です。<br>一部席種を除き、全て電子チケットでの受取りになります。</p>
+      <figure class="orb orb--b"><img src="img/fw-circle2.jpg" alt="" width="800" height="800" loading="lazy"></figure>
     </div>
-  </div>
-</section>
 
-<!-- ============ MAP ============ -->
-<section class="map" id="map" aria-labelledby="mapTitle">
-  <div class="wrap map__wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">02 / VENUE MAP</p>
-      <h2 class="sec-head__title" id="mapTitle"><span class="en">MAP</span>会場マップ</h2>
-      <p class="sec-head__lead">※会場マップは随時更新いたします。</p>
-    </header>
-    <div class="map__body">
-      <svg class="map__art" viewBox="0 0 600 360" role="img" aria-label="大津港周辺の位置関係イメージ（略図）">
-        <defs>
-          <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1" opacity=".18"/></pattern>
-        </defs>
-        <rect width="600" height="360" fill="url(#hatch)"/>
-        <path class="map__land" d="M0 250 C 80 238, 140 262, 210 248 S 330 230, 380 252 S 500 270, 600 244 L600 360 L0 360Z"/>
-        <path class="map__shore" d="M0 250 C 80 238, 140 262, 210 248 S 330 230, 380 252 S 500 270, 600 244"/>
-        <g class="map__burst" transform="translate(300 120)">
-          <circle r="4"/><circle r="22" class="r1"/><circle r="46" class="r2"/><circle r="72" class="r3"/>
-        </g>
-        <text x="300" y="214" class="map__t map__t--c">打上場所（湖上）</text>
-        <g class="map__pin" transform="translate(110 262)"><circle r="5"/><text x="0" y="26">柳ヶ崎ヨットハーバー</text></g>
-        <g class="map__pin" transform="translate(300 258)"><circle r="5"/><text x="0" y="26">大津港</text></g>
-        <g class="map__pin" transform="translate(470 266)"><circle r="5"/><text x="0" y="26">なぎさ公園</text></g>
-        <text x="16" y="28" class="map__t mono">LAKE BIWA</text>
-        <text x="584" y="348" class="map__t map__t--r mono">N ↑ (略図)</text>
-      </svg>
-      <div class="map__links">
-        <p>正確な席位置・入場口は公式の会場マップでご確認ください。</p>
-        <a class="map__link" href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/images/map2026.pdf" target="_blank" rel="noopener"><span class="mono">PDF</span>PDF版会場マップを開く<i>↗</i></a>
-        <a class="map__link" href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/images/map3_large.png" target="_blank" rel="noopener"><span class="mono">12</span>柳ヶ崎ヨットハーバー<i>↗</i></a>
-        <a class="map__link" href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/images/map2.png" target="_blank" rel="noopener"><span class="mono">13</span>なぎさ公園エリア内自由(西側)<i>↗</i></a>
-      </div>
-    </div>
-  </div>
-</section>
+    <p class="lead">お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br><small>※dアカウントはドコモ回線契約者以外でもご登録が可能です。</small></p>
 
-<!-- ============ FLOW ============ -->
-<section class="flow is-paper" id="flow" aria-labelledby="flowTitle">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">03 / HOW TO APPLY</p>
-      <h2 class="sec-head__title" id="flowTitle"><span class="en">FLOW</span>申込方法</h2>
-      <p class="sec-head__lead">お申し込みからチケット受取までの流れをご案内します。</p>
-    </header>
-    <ol class="flow__list">
-      <li><span class="flow__step mono">STEP<b>01</b></span><div><h3>スマートフォン、パソコンからお申込みください。</h3></div></li>
-      <li><span class="flow__step mono">STEP<b>02</b></span><div><h3>dアカウントでログインしてください。</h3><p>※お申込みにはdアカウントの会員登録(無料)が必要です。ご登録は<a href="https://id.smt.docomo.ne.jp/src/index.html" target="_blank" rel="noopener">【こちら】</a>。</p></div></li>
-      <li><span class="flow__step mono">STEP<b>03</b></span><div><h3>ご希望の席種・枚数をご選択ください。</h3><p class="flow__tags"><span>【ペア席/グループ席】12枚まで</span><span>【その他の座席】8枚まで</span></p></div></li>
-      <li><span class="flow__step mono">STEP<b>04</b></span><div><h3>決済・引取方法をご選択ください。</h3><p>ご当選された場合決済が行われます。コンビニ決済をご選択された場合は支払期限内にお支払いください。なお、販売によって決済方法は異なります。</p></div></li>
-      <li><span class="flow__step mono">STEP<b>05</b></span><div><h3>申込完了後、マイページ内に申込内容が表示されます。</h3><p>ご登録のメールアドレスへ申込完了メールを自動配信しております。受付番号等が記載されているため必ずご確認ください。</p></div></li>
-      <li><span class="flow__step mono">STEP<b>06</b></span><div><h3>発券は電子チケットのみとなります。</h3><p>電子チケットの発行方法はチケット購入者に別途ご案内いたします。<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ（外部サイト）</a>をご確認いただき、チケットを取得してください。</p></div></li>
-    </ol>
-    <div class="flow__cta">
-      <a class="btn btn--ember btn--lg" href="#seats"><span>席種を選ぶ</span><span class="btn__arr" aria-hidden="true">↑</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SALES ============ -->
-<section class="sales" id="sales" aria-labelledby="salesTitle">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">04 / SALES INFORMATION</p>
-      <h2 class="sec-head__title" id="salesTitle"><span class="en">SALES</span>販売情報</h2>
-      <p class="sec-head__lead">会場内での観覧には、チケットが必要です。一部席種を除き、全て電子チケットでの受取りになります。<br>お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br><small>※dアカウントはドコモ回線契約者以外でもご登録が可能です。</small></p>
-    </header>
-
-    <div class="sale-card">
-      <div class="sale-card__head">
-        <span class="mono">GENERAL SALE</span>
-        <h3>一般発売</h3>
-      </div>
-      <dl class="sale-card__body">
+    <div class="frame">
+      <h3 class="frame__ttl">一般発売</h3>
+      <dl class="kv">
         <div><dt>受付期間</dt><dd>2026年5月23日(土)10:00</dd></div>
         <div><dt>決済方法</dt><dd>クレジットカード、d払い、セブン-イレブン<small>※席種によって決済方法が異なります。詳細は受付画面にてご確認ください。</small></dd></div>
       </dl>
+      <p class="frame__foot">申し込み内容はdチケットサイト内にてご確認いただけます。</p>
+      <div class="center col2">
+        <a class="ulink" href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">抽選応募履歴を確認<i class="arw"></i></a>
+        <a class="ulink" href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">購入履歴（マイチケット）<i class="arw"></i></a>
+      </div>
     </div>
 
     <div class="acc">
-      <details class="acc__item">
-        <summary><span class="mono">E-TICKET</span>電子チケットに関して<i></i></summary>
-        <div class="acc__body">
+      <details>
+        <summary>電子チケットに関して</summary>
+        <div class="acc__b">
           <p>※一部席種を除き、全て電子チケットでの受取りになります。</p>
           <p>※電子チケットの引き取り方法などの詳細はチケット購入者に別途ご案内いたします。<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ（外部サイト）</a>よりご確認ください。<br>なお、発券方法は変更される場合がございます。</p>
         </div>
       </details>
-      <details class="acc__item">
-        <summary><span class="mono">DYNAMIC PRICING</span>ダイナミックプライシングに関して<i></i></summary>
-        <div class="acc__body">
+      <details>
+        <summary>ダイナミックプライシングに関して</summary>
+        <div class="acc__b">
           <p>※本公演はダイナミックプライシング（価格変動制）を適用した販売となります。</p>
           <p>※「ダイナミックプライシング」とは、過去の販売枚数推移、残席数、当日の天候などに関するデータを基に需要予測を行い、需要に応じたチケット価格の変更を行なうことで、お客様のニーズに応じた"適正価格"で販売を行う仕組みです。</p>
           <p>※ダイナミックプライシングの適用は、第二次先行抽選からとなります。</p>
         </div>
       </details>
-      <details class="acc__item">
-        <summary><span class="mono">RESALE</span>リセールに関して<em class="tag tag--mute">受付終了</em><i></i></summary>
-        <div class="acc__body">
+      <details>
+        <summary>リセールに関して<small>※受付終了</small></summary>
+        <div class="acc__b">
           <h4>■リセール受付開始日</h4>
-          <p>先行受付購入者：2026年5月20日(水)10:00<br><small>※当初 ご案内していた日程から変更しております。ご迷惑おかけしていることをお詫び申し上げます。</small></p>
-          <p>一般販売購入者：購入日時により異なり、発券予定日以降に出品いただけます。発券予定日は<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ(外部サイト)</a>にてご確認ください。</p>
+          <p>先行受付購入者：2026年5月20日(水)10:00<br>※当初 ご案内していた日程から変更しております。ご迷惑おかけしていることをお詫び申し上げます。<br>一般販売購入者：購入日時により異なり、発券予定日以降に出品いただけます。発券予定日は<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ(外部サイト)</a>にてご確認ください。</p>
           <h4>■リセール出品価格</h4>
           <p>ご購入時の価格にてご出品いただけます。<br>取引が成立したさい、出品価格からリセール手数料を差し引いた金額が支払われます。</p>
           <h4>■リセール販売価格</h4>
-          <p>ダイナミックプライシングが適用された価格にてご購入いただけます。<br><small>※出品/購入ともに、各種手数料が発生いたします。</small></p>
+          <p>ダイナミックプライシングが適用された価格にてご購入いただけます。<br>※出品/購入ともに、各種手数料が発生いたします。</p>
           <h4>■リセール対象外</h4>
-          <ul class="dash"><li>シガリズムラブラブシート</li><li>大津市民対象限定販売で購入された席</li><li>その他、オフィシャルチケットサイト以外で購入されたチケット</li></ul>
+          <p>・シガリズムラブラブシート<br>・大津市民対象限定販売で購入された席<br>・その他、オフィシャルチケットサイト以外で購入されたチケット</p>
         </div>
       </details>
-      <details class="acc__item">
-        <summary><span class="mono">FEES</span>各種手数料<i></i></summary>
-        <div class="acc__body fees">
-          <div><h4>第一次先行</h4><dl><dt>先行手数料</dt><dd>640円/枚</dd><dt>システム利用料</dt><dd>330円/枚</dd><dt>コンビニ決済手数料</dt><dd>330円/件<small>※コンビニ決済ご選択時にのみ発生</small></dd><dt>電子チケット発券手数料</dt><dd>165円/枚</dd></dl></div>
-          <div><h4>第二次・第三次先行</h4><dl><dt>先行手数料</dt><dd>560円/枚</dd><dt>システム利用料</dt><dd>330円/枚</dd><dt>電子チケット発券手数料</dt><dd>165円/枚</dd></dl></div>
-          <div><h4>先着販売時</h4><dl><dt>システム利用料</dt><dd>330円/枚</dd><dt>コンビニ決済手数料</dt><dd>330円/件<small>※コンビニ決済ご選択時にのみ発生</small></dd><dt>電子チケット発券手数料</dt><dd>165円/枚</dd></dl></div>
-          <p class="fees__note">※全て税込価格となります。</p>
-        </div>
-      </details>
-      <details class="acc__item" id="purin">
-        <summary><span class="mono">BONUS</span>[ポムポムプリンオリジナル特典つきイス席] 購入者特典に関して<i></i></summary>
-        <div class="acc__body">
+      <details id="purin">
+        <summary>[ポムポムプリンオリジナル特典つきイス席] 購入者特典に関して</summary>
+        <div class="acc__b">
           <p>①もれなくもらえる！びわ湖大花火大会限定「ポムポムプリンフォンタブ」※オリジナル絵柄使用</p>
           <p>②コラボ食品登場！「彦根でみつけた ポムポムプリンのイイプリン」割引券※数量限定</p>
           <h4>■配布対象：</h4>
-          <p>「ポムポムプリンオリジナル特典つきイス席」をご購入いただいた方全員に、チケット1枚につき1個を配布いたします。<br><small>※特典はイベント当日、専用ブースにてお渡し予定です。詳細については後日ご案内いたします。</small></p>
+          <p>「ポムポムプリンオリジナル特典つきイス席」をご購入いただいた方全員に、チケット1枚につき1個を配布いたします。<br>※特典はイベント当日、専用ブースにてお渡し予定です。詳細については後日ご案内いたします。</p>
           <h4>■配布日時・場所：</h4>
           <p>2026びわ湖大花火大会 開催当日<br>会場内専用ブースにて配布</p>
-          <ul class="small-notes">
-            <li>※配布に関する詳細は、後日改めてご案内いたします。</li>
-            <li>※配布内容は予告なく変更となる場合がございます。あらかじめご了承ください。</li>
-            <li>※特典内容の変更によるチケットのキャンセル・返金はお受けできません。</li>
-            <li>※特典②の割引券・商品は数量限定。割引券配布後も引換時に在庫がない場合もあります。ご了承ください。</li>
-            <li>※特典内容は予告なく変更される場合があります。</li>
-            <li>※変更によるキャンセル・返金はできません。</li>
-          </ul>
+          <p class="fine">※配布に関する詳細は、後日改めてご案内いたします。<br>※配布内容は予告なく変更となる場合がございます。あらかじめご了承ください。<br>※特典内容の変更によるチケットのキャンセル・返金はお受けできません。<br>※特典②の割引券・商品は数量限定。割引券配布後も引換時に在庫がない場合もあります。ご了承ください。<br>※特典内容は予告なく変更される場合があります。<br>※変更によるキャンセル・返金はできません。</p>
         </div>
       </details>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ============ NOTES ============ -->
-<section class="notes" id="notes" aria-labelledby="notesTitle">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">05 / IMPORTANT NOTES</p>
-      <h2 class="sec-head__title" id="notesTitle"><span class="en">NOTES</span>注意事項</h2>
-    </header>
-    <div class="notes__key">
-      <div><b>3歳以上</b><span>の方は、チケットが必要となります。</span></div>
-      <div><b>傘 NG</b><span>雨天の場合はレインコートを着用いただき傘の使用はご遠慮願います。</span></div>
-      <div><b>払戻し不可</b><span>花火大会が開催されなかった場合以外、いかなる場合も払い戻しは出来ません。</span></div>
-      <div><b>公共交通</b><span>交通規制により周辺道路は非常に混み合いますので、公共交通機関でのご来場にご協力下さい。</span></div>
+  <!-- MAP -->
+  <section class="sec sec--dome" id="map">
+    <div class="dome">
+      <header class="ttl ttl--plain"><h2><span class="ttl__en">VENUE MAP</span><span class="ttl__ja">会場マップ</span></h2></header>
+      <p class="dome__txt">※会場マップは随時更新いたします。</p>
+      <a class="ulink" href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/images/map2026.pdf" target="_blank" rel="noopener">PDF版会場マップを開く<i class="arw"></i></a>
+      <a class="ulink" href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/images/map3_large.png" target="_blank" rel="noopener">12.柳ヶ崎ヨットハーバー<i class="arw"></i></a>
+      <a class="ulink" href="https://ssw.web.docomo.ne.jp/ticket/biwako-fireworks/images/map2.png" target="_blank" rel="noopener">13.なぎさ公園エリア内自由(西側)<i class="arw"></i></a>
     </div>
-    <ol class="notes__list">
+  </section>
+
+  <!-- FLOW -->
+  <section class="sec" id="flow">
+    <header class="ttl"><h2><span class="ttl__en">HOW TO APPLY</span><span class="ttl__ja">申込方法</span></h2></header>
+    <p class="lead center-t">お申し込みからチケット受取までの流れをご案内します。</p>
+    <ol class="steps">
+      <li><span class="steps__n">STEP<b>1</b></span><p>スマートフォン、パソコンからお申込みください。</p></li>
+      <li><span class="steps__n">STEP<b>2</b></span><p>dアカウントでログインしてください。</p><small>※お申込みにはdアカウントの会員登録(無料)が必要です。ご登録は<a href="https://id.smt.docomo.ne.jp/src/index.html" target="_blank" rel="noopener">【こちら】</a>。</small></li>
+      <li><span class="steps__n">STEP<b>3</b></span><p>ご希望の席種・枚数をご選択ください。</p><small>【ペア席/グループ席】12枚まで<br>【その他の座席】8枚まで</small></li>
+      <li><span class="steps__n">STEP<b>4</b></span><p>決済・引取方法をご選択ください。</p><small>ご当選された場合決済が行われます。コンビニ決済をご選択された場合は支払期限内にお支払いください。<br>なお、販売によって決済方法は異なります。</small></li>
+      <li><span class="steps__n">STEP<b>5</b></span><p>申込完了後、マイページ内に申込内容が表示されます。</p><small>ご登録のメールアドレスへ申込完了メールを自動配信しております。受付番号等が記載されているため必ずご確認ください。</small></li>
+      <li><span class="steps__n">STEP<b>6</b></span><p>発券は電子チケットのみとなります。</p><small>電子チケットの発行方法はチケット購入者に別途ご案内いたします。<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ（外部サイト）</a>をご確認いただき、チケットを取得してください。</small></li>
+    </ol>
+  </section>
+
+  <!-- NOTES -->
+  <section class="sec sec--notes" id="notes">
+    <header class="ttl ttl--icon"><h2><span class="ttl__en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Zm0 6v6m0 2.5v.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>IMPORTANT NOTES</span><span class="ttl__ja">注意事項</span></h2></header>
+    <ol class="notes">
       <li>一部席種を除き、全て電子チケットでの受取りになります。</li>
       <li>会場一帯は大混雑が予想されます。</li>
       <li>交通規制により周辺道路は非常に混み合いますので、公共交通機関でのご来場にご協力下さい。</li>
@@ -367,7 +245,7 @@
       <li>雨天の場合はレインコートを着用いただき傘の使用はご遠慮願います。</li>
       <li>カメラ撮影用三脚は、カメラ席でのみご利用いただけます。（カメラ席以外での利用はご遠慮願います。）</li>
       <li>有料観覧席会場内でのレジャーシートのご利用は禁止となります。</li>
-      <li>必ず指定された席番にてご観覧ください。</li>
+      <li>必ず指定された席番にてご観覧ください、</li>
       <li>スタッフの案内に従っていただけない場合は、退場していただく場合がございます（返金不可）</li>
       <li>開始時刻直前は大変混雑致します。入設後が暗くなりますとお席へのご案内が難しくなりますので、できるだけ早目にご入場いただきますようお願いします。</li>
       <li>花火終了直後は大変混雑いたします。</li>
@@ -375,139 +253,93 @@
       <li>本大会の演出変更に伴うチケットの払い戻しはございません。</li>
       <li>荒天による中止に伴い 払戻しが発生した場合、払戻し対象はチケット代・システム利用料・先行サービス料のみとなり、発券手数料・セブン-イレブン決済手数料は対象外とさせていただきます。ご理解・ご了承の上、購入いただきます様、何卒宜しくお願いいたします。</li>
     </ol>
-  </div>
-</section>
+  </section>
 
-<!-- ============ FAQ ============ -->
-<section class="faq is-paper" id="faq" aria-labelledby="faqTitle">
-  <div class="wrap faq__wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">06 / FAQ</p>
-      <h2 class="sec-head__title" id="faqTitle"><span class="en">FAQ</span>よくあるご質問</h2>
-    </header>
-    <div class="acc acc--faq">
-      <details class="acc__item">
-        <summary><span class="q">Q</span>ご利用方法について<i></i></summary>
-        <div class="acc__body">
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <header class="ttl"><h2><span class="ttl__en">FAQ</span><span class="ttl__ja">よくあるご質問</span></h2></header>
+    <div class="faq">
+      <details>
+        <summary><span>Q1.</span>ご利用方法について</summary>
+        <div class="acc__b">
           <p>インターネット環境があればご利用いただけます。パソコン、スマートフォン、タブレットが必要となります。<br>推奨環境は以下のとおりとなっております。</p>
-          <div class="env">
-            <div><h4>パソコン</h4><p><b>Windows</b>Microsoft Edge（最新版）／Mozilla Firefox（最新版）／Google Chrome（最新版）</p><p><b>MacOS</b>MacOS14以上／Safari（最新版）</p></div>
-            <div><h4>スマートフォン</h4><p><b>iOS（最新版）</b>標準ブラウザ Safari（最新版）</p><p><b>Android 13以降</b>標準ブラウザ GoogleChrome（最新版）</p></div>
-          </div>
+          <p>■パソコン<br>＜Windows＞<br>・Microsoft Edge（最新版）<br>・Mozilla Firefox（最新版）<br>・Google Chrome（最新版）<br>＜MacOS＞<br>・MacOS14以上<br>・Safari（最新版）</p>
+          <p>■スマートフォン<br>・iOS（最新版）<br>標準ブラウザ Safari（最新版）<br>・Android 13以降<br>標準ブラウザ GoogleChrome（最新版）</p>
         </div>
       </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>会員登録が必要ですか？<i></i></summary>
-        <div class="acc__body"><p>お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br>※dアカウントはドコモ回線契約者以外でもご登録が可能です。ご登録は<a href="https://id.smt.docomo.ne.jp/src/index.html" target="_blank" rel="noopener">【こちら】</a>。</p></div>
+      <details>
+        <summary><span>Q2.</span>会員登録が必要ですか？</summary>
+        <div class="acc__b"><p>お申込みにはdアカウントのご登録が必要となります。必ず事前にご登録をお願いします。<br>※dアカウントはドコモ回線契約者以外でもご登録が可能です。ご登録は<a href="https://id.smt.docomo.ne.jp/src/index.html" target="_blank" rel="noopener">【こちら】</a>。</p></div>
       </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>決済方法<i></i></summary>
-        <div class="acc__body"><p>クレジットカード、d払い、全国のセブン-イレブンでのお支払いとなっております。<br>※支払方法により手数料がかかる場合があります。<br>※受付毎に決済方法は異なります。予めご了承ください。</p></div>
+      <details>
+        <summary><span>Q3.</span>決済方法</summary>
+        <div class="acc__b"><p>クレジットカード、d払い、全国のセブン-イレブンでのお支払いとなっております。<br>※支払方法により手数料がかかる場合があります。<br>※受付毎に決済方法は異なります。予めご了承ください。</p></div>
       </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>引取方法<i></i></summary>
-        <div class="acc__body"><p>一部をのぞき、電子チケットでの発券となっております。</p></div>
+      <details>
+        <summary><span>Q4.</span>引取方法</summary>
+        <div class="acc__b"><p>一部をのぞき、電子チケットでの発券となっております。</p></div>
       </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>電子チケットに関して<i></i></summary>
-        <div class="acc__body"><p>電子チケットの引き取り方法などの詳細はチケット購入者に別途ご案内いたします。<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ（外部サイト）</a>よりご確認ください。</p></div>
+      <details>
+        <summary><span>Q5.</span>電子チケットに関して</summary>
+        <div class="acc__b"><p>電子チケットの引き取り方法などの詳細はチケット購入者に別途ご案内いたします。<a href="https://tixplus.jp/feature/biwakohanabi_2026/" target="_blank" rel="noopener">チケプラ特設ページ（外部サイト）</a>よりご確認ください。</p></div>
       </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>各種手数料<i></i></summary>
-        <div class="acc__body"><p>先行手数料・システム利用料・コンビニ決済手数料・電子チケット発券手数料がかかります。受付ごとの金額は<a href="#sales" data-open="fees">販売情報「各種手数料」</a>をご覧ください。<br>※全て税込価格となります。</p></div>
-      </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>クレジットカードを持ってません<i></i></summary>
-        <div class="acc__body"><p>d払い、全国のセブン-イレブンでもお支払いできます。払込票記載の期間内に、店内レジで代金をお支払いください。期間を過ぎますと自動的にキャンセルになります。<br>※受付毎に決済方法は異なります。予めご了承ください。</p></div>
-      </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>申込内容を確認したい<i></i></summary>
-        <div class="acc__body"><p>dチケットサイト内にてご確認いただけます。</p><p><a href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">■抽選応募履歴</a><br><a href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">■購入履歴マイチケット</a></p></div>
-      </details>
-      <details class="acc__item">
-        <summary><span class="q">Q</span>申込をキャンセルしたい<i></i></summary>
-        <div class="acc__body"><p>大会が開催されなかった場合以外、いかなる場合も払い戻しは出来ません。予めご了承のうえご購入ください。</p></div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ============ OFFLINE / APP ============ -->
-<section class="offline" id="offline" aria-labelledby="offTitle">
-  <div class="wrap offline__wrap">
-    <div class="offline__text">
-      <p class="sec-head__num mono">07 / OFFLINE</p>
-      <h2 class="offline__title" id="offTitle"><span class="en">SAVE<br>TO HOME</span>電波がつながりにくい当日も、<br>このページはスマホの中に。</h2>
-      <p>会場周辺は大混雑で通信がつながりにくくなることがあります。ホーム画面に追加しておくと、席種・注意事項・FAQ・お問い合わせ先をオフラインでも確認できます。アプリストアからのダウンロードや会員登録は不要です。</p>
-      <div class="offline__status" id="offStatus" data-state="idle">
-        <span class="offline__led" aria-hidden="true"></span>
-        <span id="offStatusText">オフライン保存を準備しています…</span>
-      </div>
-      <div class="offline__btns">
-        <button class="btn btn--ember" id="installBtn" hidden>ホーム画面に追加する</button>
-        <a class="btn btn--line" href="guide.html">追加方法を見る（iPhone / Android）</a>
-      </div>
-    </div>
-    <div class="offline__phone" aria-hidden="true">
-      <div class="phone">
-        <div class="phone__screen">
-          <div class="phone__bar"><span>19:28</span><span class="phone__sig">圏外</span></div>
-          <div class="phone__app">
-            <p class="mono">BIWAKO HANABI 2026</p>
-            <b>08.06 THU</b>
-            <span>19:30-20:30予定</span>
-            <ul><li>席種・お申込み</li><li>注意事項</li><li>よくあるご質問</li><li>お問い合わせ</li></ul>
-            <em>OFFLINE READY</em>
-          </div>
+      <details>
+        <summary><span>Q6.</span>各種手数料</summary>
+        <div class="acc__b">
+          <p>[ 第一次先行 ]<br>先行手数料：640円/枚<br>システム利用料：330円/枚<br>コンビニ決済手数料：330円/件※コンビニ決済ご選択時にのみ発生<br>電子チケット発券手数料:165円/枚</p>
+          <p>[ 第二次・第三次先行 ]<br>先行手数料：560円/枚<br>システム利用料：330円/枚<br>電子チケット発券手数料：165円/枚</p>
+          <p>[ 先着販売時 ]<br>システム利用料：330円/枚<br>コンビニ決済手数料：330円/件※コンビニ決済ご選択時にのみ発生<br>電子チケット発券手数料：165円/枚</p>
+          <p>※全て税込価格となります。</p>
         </div>
-      </div>
+      </details>
+      <details>
+        <summary><span>Q7.</span>クレジットカードを持ってません</summary>
+        <div class="acc__b"><p>d払い、全国のセブン-イレブンでもお支払いできます。払込票記載の期間内に、店内レジで代金をお支払いください。期間を過ぎますと自動的にキャンセルになります。※受付毎に決済方法は異なります。予めご了承ください。</p></div>
+      </details>
+      <details>
+        <summary><span>Q8.</span>申込内容を確認したい</summary>
+        <div class="acc__b"><p>dチケットサイト内にてご確認いただけます。<br><a href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">■抽選応募履歴</a><br><a href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">■購入履歴マイチケット</a></p></div>
+      </details>
+      <details>
+        <summary><span>Q9.</span>申込をキャンセルしたい</summary>
+        <div class="acc__b"><p>大会が開催されなかった場合以外、いかなる場合も払い戻しは出来ません。予めご了承のうえご購入ください。</p></div>
+      </details>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ============ CONTACT ============ -->
-<section class="contact" id="contact" aria-labelledby="contactTitle">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-head__num mono">08 / CONTACT</p>
-      <h2 class="sec-head__title" id="contactTitle"><span class="en">CONTACT</span>お問い合わせ</h2>
-    </header>
-    <div class="contact__grid">
-      <a class="contact__card" href="https://dticket-support.zendesk.com/hc/ja" target="_blank" rel="noopener">
-        <span class="mono">ACCOUNT / AFTER PURCHASE</span>
-        <p>アカウント登録 / ご購入後のチケットに関するお問い合わせ</p>
-        <b>d ticketカスタマーサポート</b>
-        <small>https://dticket-support.zendesk.com/hc/ja ↗</small>
-      </a>
-      <a class="contact__card" href="tel:05055363944">
-        <span class="mono">OTHER</span>
-        <p>その他のお問い合わせ</p>
-        <b>びわ湖大花火大会コールセンター</b>
-        <strong class="contact__tel">050-5536-3944</strong>
-        <small>平日10:00-17:00<br>※先行抽選受付期間中は土日も対応。<br>※大会当日のみ10:00-21:00まで開設</small>
-      </a>
+  <!-- CONTACT -->
+  <section class="sec sec--dome" id="contact">
+    <div class="dome">
+      <header class="ttl ttl--plain"><h2><span class="ttl__en">CONTACT</span><span class="ttl__ja">お問い合わせ</span></h2></header>
+      <p class="dome__txt">アカウント登録 / ご購入後のチケットに関するお問い合わせ</p>
+      <p class="dome__name">d ticketカスタマーサポート</p>
+      <a class="ulink" href="https://dticket-support.zendesk.com/hc/ja" target="_blank" rel="noopener">dticket-support.zendesk.com<i class="arw"></i></a>
+      <p class="dome__txt dome__txt--gap">その他のお問い合わせ</p>
+      <p class="dome__name">びわ湖大花火大会コールセンター</p>
+      <a class="dome__tel" href="tel:05055363944">050-5536-3944</a>
+      <p class="dome__small">平日10:00-17:00<br>※先行抽選受付期間中は土日も対応。<br>※大会当日のみ10:00-21:00まで開設</p>
     </div>
-  </div>
-</section>
+  </section>
 
+  <!-- FOOTER -->
+  <footer class="foot">
+    <p class="foot__en">BIWAKO FIREWORKS</p>
+    <p class="foot__logo">びわ湖大花火大会</p>
+    <p class="foot__year">2026</p>
+    <ul class="gnav gnav--foot">
+      <li><a href="#seats">席種・お申込み<i class="arw"></i></a></li>
+      <li><a href="#flow">申込方法<i class="arw"></i></a></li>
+      <li><a href="#notes">注意事項<i class="arw"></i></a></li>
+      <li><a href="#faq">よくあるご質問<i class="arw"></i></a></li>
+      <li><a href="guide.html">オフラインで使う<i class="arw"></i></a></li>
+    </ul>
+    <p class="offstat" id="offStatus" data-state="idle"><span></span><em id="offStatusText">オフライン保存を準備しています</em></p>
+    <button class="ulink ulink--btn" id="installBtn" hidden>ホーム画面に追加<i class="arw"></i></button>
+    <p class="foot__copy">© 2026 びわ湖大花火大会</p>
+  </footer>
 </main>
 
-<footer class="ftr">
-  <div class="ftr__big" aria-hidden="true">BIWAKO<br>FIREWORKS</div>
-  <div class="ftr__row">
-    <p>© 2026 びわ湖大花火大会</p>
-    <a href="#top" class="mono">BACK TO TOP ↑</a>
-  </div>
-</footer>
-
-<!-- Sticky purchase bar (mobile) / side tab (desktop) -->
-<div class="buybar" id="buybar" aria-hidden="true">
-  <div class="buybar__info"><span class="mono">TICKET 2026</span><b>8/6(木) 19:30〜</b></div>
-  <a class="btn btn--ember" href="#seats" tabindex="-1">チケット購入はこちら<span aria-hidden="true">→</span></a>
-</div>
-<a class="sidetab" href="#seats" aria-label="チケット購入はこちら"><span class="mono">TICKET</span><b>チケット購入</b><i aria-hidden="true">→</i></a>
-
-<div class="netbadge" id="netbadge" role="status" hidden><span></span>オフライン表示中 — 保存済みの情報を表示しています</div>
+<div class="netbadge" id="netbadge" role="status" hidden>オフライン表示中</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/seats.js"></script>

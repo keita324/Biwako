@@ -43,7 +43,7 @@ window.BIWAKO_SEATS = [
     price: 5000, unit: "1名",
     status: "on",
     seller: "KKday", url: "https://www.kkday.com/product/580095?cid=19263&ud1=officialsite", external: true,
-    lead: "観覧エリア内は自由席。早めに入場できるファストパス付きプランも販売。",
+    lead: "",
     notes: [
       "・早めに入場できるファストパス付きプランも販売。",
       "・観覧エリア内は自由席です。当日配布するレジャーシート内でご観覧ください。",
@@ -91,7 +91,7 @@ window.BIWAKO_SEATS = [
     price: 30000, unit: "最大6名",
     status: "on",
     seller: "KKday", url: "https://www.kkday.com/product/580096?cid=19263&ud1=officialsite&ud2=chairseat", external: true,
-    lead: "駐車場の屋上の最前列から花火を観覧することができます。",
+    lead: "",
     notes: [
       "・びわ湖大花火大会の新エリア、駐車場の屋上の最前列から花火を観覧することができます。",
       "・右方向にマンションがあり一部花火が見えにくい場合があります。予めご了承ください。",
@@ -106,8 +106,7 @@ window.BIWAKO_SEATS = [
     price: 70000, unit: "5名1組",
     status: "few", statusText: "残り1席！",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "小高いゆったりとした芝生スペースに風情のある寛ぎの床几席を設置。飲み放題付きシートとなっております。",
-    notes: ["表記の価格は、5名1組の価格となっております。"],
+    lead: "小高いゆったりとした芝生スペースに風情のある寛ぎの床几席を設置飲み放題付きシートとなっております。表記の価格は、5名1組の価格となっております。",
     tags: ["飲み放題"], perks: true,
     who: ["group"]
   },
@@ -163,7 +162,7 @@ window.BIWAKO_SEATS = [
     price: 29000, unit: "1名",
     status: "on",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "リクライニングチェアでゆったり観覧！エリア専用トイレ設置・飲み放題付きシートとなっております。",
+    lead: "リクライニングチェアでゆったり観覧！\nエリア専用トイレ設置・飲み放題付きシートとなっております。",
     tags: ["飲み放題", "専用トイレ"], perks: true,
     who: ["solo", "pair"]
   },
@@ -172,7 +171,7 @@ window.BIWAKO_SEATS = [
     price: 52000, unit: "ペア1組",
     status: "on",
     seller: "滋賀・びわ湖観光情報", url: "https://www.biwako-visitors.jp/shigarhythm-activity/detail/?id=1206310", external: true,
-    lead: "一番人気エリアの大津港ターミナルにてペアでゆったりと鑑賞。飲料（アルコール含む）飲み放題付。",
+    lead: "一番人気エリアの大津港ターミナルにてペアでゆったりと鑑賞\n飲料（アルコール含む）飲み放題付",
     notes: ["※一般発売より販売", "【リセール対象外】", "※表記の価格は、ペア1組の価格となっております。", "※滋賀・びわ湖観光情報サイト内での販売となります"],
     tags: ["飲み放題"], perks: true,
     who: ["pair"]
@@ -182,7 +181,7 @@ window.BIWAKO_SEATS = [
     price: 16000, unit: "1名",
     status: "on",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "眺望が良い２階テラス(施設名：アーカス)からスケール大きく花火をご覧いただけるプランです。",
+    lead: "①眺望が良い２階テラス(施設名：アーカス)からスケール大きく花火をご覧いただけるプランです。",
     notes: ["②和菓子は、叶匠寿庵「和菓子」と「お茶」を添え提供いたします。会場でお召し上がりいただけるようセットいたします。お持ち帰りでお土産としてもご利用可能です。(常温保存可能)", "③このエリアの運営はJTBが行います。"],
     tags: ["和菓子・お茶付"], perks: true,
     who: ["solo", "pair"]
@@ -192,8 +191,8 @@ window.BIWAKO_SEATS = [
     price: 13000, unit: "1名",
     status: "on",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "台船正面から、花火を大迫力でお楽しみいただけるプランです。",
-    notes: ["②和菓子は、叶匠寿庵「和菓子」と「お茶」を添え提供いたします。(常温保存可能)", "③エリア専用トイレ設置がございます。", "④このエリアの運営はJTBが行います。"],
+    lead: "①台船正面から、花火を大迫力でお楽しみいただけるプランです。",
+    notes: ["②和菓子は、叶匠寿庵「和菓子」と「お茶」を添え提供いたします。会場でお召し上がりいただけるようセットいたします。お持ち帰りでお土産としてもご利用可能です。(常温保存可能)", "③エリア専用トイレ設置がございます。", "④このエリアの運営はJTBが行います。"],
     tags: ["和菓子・お茶付", "専用トイレ"], perks: true,
     who: ["solo"]
   },
@@ -202,8 +201,8 @@ window.BIWAKO_SEATS = [
     price: 26000, unit: "ペア1組",
     status: "on",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "台船正面から、花火を大迫力で。２名並び確約でご案内いたします。",
-    notes: ["②和菓子は、叶匠寿庵「和菓子」と「お茶」を添え提供いたします。(常温保存可能)", "③エリア専用トイレ設置がございます。", "④このエリアの運営はJTBが行います。", "⑤ペア席の場合、２名並び確約でご案内いたします。"],
+    lead: "①台船正面から、花火を大迫力でお楽しみいただけるプランです。",
+    notes: ["②和菓子は、叶匠寿庵「和菓子」と「お茶」を添え提供いたします。会場でお召し上がりいただけるようセットいたします。お持ち帰りでお土産としてもご利用可能です。(常温保存可能)", "③エリア専用トイレ設置がございます。", "④このエリアの運営はJTBが行います。", "⑤ペア席の場合、２名並び確約でご案内いたします。"],
     tags: ["和菓子・お茶付", "専用トイレ"], perks: true,
     who: ["pair"]
   },
@@ -212,7 +211,7 @@ window.BIWAKO_SEATS = [
     price: 9100, unit: "1名",
     status: "on",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "花火を間近で楽しめるG・Hエリアを確約！さらに限定のオリジナル特典もご用意！",
+    lead: "びわ湖大花火大会限定のポムポムプリン特典付きイス席。\n花火を間近で楽しめるG・Hエリアを確約！さらに限定のオリジナル特典もご用意！",
     notes: ["①必ずもらえる「ポムポムプリンフォンタブ」※限定絵柄使用", "②数量限定コラボ食品「彦根でみつけた ポムポムプリンのイイプリン」割引券", "※特典②の割引券・商品は数量限定。割引券配布後も引換時に在庫がない場合もあります。ご了承ください。", "※特典内容は予告なく変更される場合があります。", "※変更によるキャンセル・返金はできません。"],
     tags: ["限定特典"], perks: true,
     who: ["solo", "pair"],
@@ -223,7 +222,7 @@ window.BIWAKO_SEATS = [
     price: 8500, unit: "1名",
     status: "on",
     seller: "dチケット", url: "https://dticket.docomo.ne.jp/event/venue/260806BWHS13",
-    lead: "ゆったり椅子に座ってご観覧。イス席の中で、より湖畔に近いエリアとなっております。",
+    lead: "ゆったり椅子に座ってご観覧\n※イス席の中で、より湖畔に近いエリアとなっております。",
     who: ["solo", "pair"]
   },
   {

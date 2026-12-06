@@ -1,6 +1,6 @@
 /* びわ湖大花火大会 2026 — service worker (offline support)
  * 更新時は VERSION を上げてください。 */
-var VERSION = "biwako-2026-v1";
+var VERSION = "biwako-2026-v2";
 var CORE = VERSION + "-core";
 var RUNTIME = VERSION + "-rt";
 var FONTS = "biwako-fonts"; // versionless: fonts rarely change
@@ -16,7 +16,12 @@ var PRECACHE = [
   "./manifest.webmanifest",
   "./icons/icon.svg",
   "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icons/icon-512.png",
+  "./img/fw-arch.jpg",
+  "./img/fw-card.jpg",
+  "./img/fw-circle1.jpg",
+  "./img/fw-circle2.jpg",
+  "./img/fw-wide.jpg"
 ];
 
 self.addEventListener("install", function (e) {

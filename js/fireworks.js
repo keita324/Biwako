@@ -362,7 +362,8 @@
     requestAnimationFrame(frame);
   }
   function stop() { running = false; }
-  function update() { (visible && inView) ? start() : stop(); }
+  function wide() { return window.innerWidth >= 1200; }
+  function update() { (visible && (inView || wide())) ? start() : stop(); }
 
   // still frame for reduced motion
   function still() {
@@ -373,9 +374,15 @@
   }
 
   /* ---------- events ---------- */
-  var hero = canvas.parentElement;
+  var hero = document.querySelector("[data-fw-tap]") || canvas.parentElement;
+  var auto = canvas.getAttribute("data-auto") !== "off";
+  window.BiwakoFW = {
+    burst: function (xr, yr, type, s) { explode({ x: W * xr, y: HZ * yr, s: s || 1, type: type || "peony" }); },
+    water: function (xr) { waterBurst(W * xr); },
+    frame: function (n) { for (var i = 0; i < (n || 1); i++) { step(1); drawSky(); } compose(); }
+  };
   hero.addEventListener("pointerdown", function (e) {
-    if (e.target.closest("a,button,input,select,label")) return;
+    if (e.target.closest("a,button,input,select,label,summary")) return;
     var r = canvas.getBoundingClientRect();
     var x = e.clientX - r.left, y = e.clientY - r.top;
     if (reduce) return;
@@ -385,7 +392,7 @@
 
   document.addEventListener("visibilitychange", function () { visible = !document.hidden; update(); });
   if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (en) { inView = en[0].isIntersecting; update(); }, { threshold: 0.02 }).observe(canvas);
+    new IntersectionObserver(function (en) { inView = en[0].isIntersecting; update(); }, { threshold: 0.02 }).observe(hero);
   }
   var rt;
   window.addEventListener("resize", function () {
@@ -398,7 +405,8 @@
   });
 
   resize();
-  if (reduce) { still(); }
+  if (!auto) { reduce = true; }
+  else if (reduce) { still(); }
   else {
     // opening: a few shells right away
     setTimeout(function () { launch(W * 0.32, HZ * 0.3, "chrysanthemum", 1.1); }, 250);
