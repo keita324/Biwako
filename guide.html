@@ -4,144 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ホーム画面への追加方法｜びわ湖大花火大会 2026 チケット</title>
-<meta name="description" content="びわ湖大花火大会 2026 オフィシャルチケット。2026年8月6日（木）19:30-20:30予定、滋賀県営大津港沖水面一帯。席種・お申込み、申込方法、注意事項。">
-<meta name="theme-color" content="#1b2246">
+<meta name="description" content="びわ湖大花火大会 2026 チケットサイトをホーム画面に追加して、オフラインでも情報を確認する方法。">
+<meta name="theme-color" content="#050608">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="びわ湖花火">
-<meta property="og:title" content="びわ湖大花火大会 2026">
-<meta property="og:description" content="2026年8月6日（木）19:30-20:30予定 滋賀県営大津港沖水面一帯">
-<meta property="og:image" content="img/fw-wide.jpg">
+<meta property="og:title" content="びわ湖大花火大会 2026 チケット">
+<meta property="og:image" content="img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<!-- fixed night sky (all sizes) -->
-<div class="sky" aria-hidden="true">
-  <canvas id="sky" data-auto="on"></canvas>
-  <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span><span class="star s4"></span>
-</div>
-
-<!-- ======== LEFT (desktop) ======== -->
-<aside class="pane-l" aria-label="お知らせ">
-  <p class="catch">
-    <span class="catch__1">びわ湖大花火大会</span>
-    <i class="catch__line" aria-hidden="true"></i>
-    <span class="catch__2">2026年8月6日（木）</span>
-  </p>
-  <div class="news">
-    <p class="vlabel">（&nbsp;販売情報&nbsp;）</p>
-    <a class="news__card" href="index.html#sales">
-      <span class="news__img"><img src="img/fw-card.jpg" alt="" width="800" height="560" loading="lazy"></span>
-      <span class="news__date">2026.05.23</span>
-      <span class="news__ttl">一般発売<br>受付期間：2026年5月23日(土)10:00</span>
-      <span class="ulink">詳細はこちら<i class="arw"></i></span>
-    </a>
-  </div>
-</aside>
-
-<!-- ======== RIGHT MENU (desktop) / DRAWER (mobile) ======== -->
-<nav class="pane-r" id="menu" aria-label="メニュー">
-  <p class="pane-r__label" aria-hidden="true">(&nbsp;Menu&nbsp;)</p>
-  <ul class="gnav">
-    <li><a href="index.html#top">TOP<i class="arw"></i></a></li>
-    <li><a href="index.html#overview">大会概要<i class="arw"></i></a></li>
-    <li><a href="index.html#seats">席種・お申込み<i class="arw"></i></a></li>
-    <li><a href="index.html#sales">販売情報<i class="arw"></i></a></li>
-    <li><a href="index.html#map">会場マップ<i class="arw"></i></a></li>
-    <li><a href="index.html#flow">申込方法<i class="arw"></i></a></li>
-    <li><a href="index.html#notes">注意事項<i class="arw"></i></a></li>
-    <li><a href="index.html#faq">よくあるご質問<i class="arw"></i></a></li>
-  </ul>
-  <ul class="subnav">
-    <li><a href="https://dticket.docomo.ne.jp/lottery/history" target="_blank" rel="noopener">抽選応募履歴</a></li>
-    <li><a href="https://dticket.docomo.ne.jp/ticket/list" target="_blank" rel="noopener">購入履歴（マイチケット）</a></li>
-    <li><a href="index.html#contact">お問い合わせ</a></li>
-    <li><a href="guide.html">オフラインで使う</a></li>
-  </ul>
-  <p class="pane-r__note">びわ湖大花火大会コールセンター<br><a href="tel:05055363944">050-5536-3944</a>（平日10:00-17:00）</p>
-  <span class="pane-r__vline" aria-hidden="true"></span>
-  <a class="paren-cta" href="index.html#seats">
-    <b>チケット購入</b>
-    <span>お申込みはこちら<i class="arw"></i></span>
+<header class="hd is-solid" id="hd">
+  <a class="hd__mark" href="index.html" aria-label="びわ湖大花火大会 2026 トップへ">
+    <span class="hd__ja">びわ湖大花火大会</span><span class="hd__yr">2026</span>
   </a>
-</nav>
+  <nav class="hd__nav" aria-label="サイト内">
+    <a href="index.html#overview">大会概要</a>
+    <a href="index.html#seats">席種</a>
+    <a href="index.html#sales">販売情報</a>
+    <a href="index.html#flow">申込方法</a>
+    <a href="index.html#notes">注意事項</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+  <a class="hd__buy" href="index.html#seats">チケット購入</a>
+  <button class="hd__menu" id="menuBtn" aria-controls="menu" aria-expanded="false"><span class="o">Menu</span><span class="x">Close</span></button>
+</header>
 
-<!-- mobile rail -->
-<div class="rail">
-  <button class="rail__menu" id="menuBtn" aria-controls="menu" aria-expanded="false" aria-label="メニュー"><span class="o">(&nbsp;Menu&nbsp;)</span><span class="x">×</span></button>
-  <span class="rail__line" aria-hidden="true"></span>
-  <a class="rail__cta" href="index.html#seats"><b>チケット購入</b><span>お申込みはこちら</span><i class="arw arw--v"></i></a>
+<div class="menu" id="menu" hidden>
+  <nav class="menu__in" aria-label="メニュー">
+    <ol class="menu__list">
+      <li><a href="index.html#overview"><i>01</i>大会概要</a></li>
+      <li><a href="index.html#seats"><i>02</i>席種・お申込み</a></li>
+      <li><a href="index.html#sales"><i>03</i>販売情報</a></li>
+      <li><a href="index.html#flow"><i>04</i>申込方法</a></li>
+      <li><a href="index.html#map"><i>05</i>会場マップ</a></li>
+      <li><a href="index.html#notes"><i>06</i>注意事項</a></li>
+      <li><a href="index.html#faq"><i>07</i>よくあるご質問</a></li>
+      <li><a href="index.html#contact"><i>08</i>お問い合わせ</a></li>
+    </ol>
+    <a class="btn btn--block" href="index.html#seats">チケットを購入する<i class="ar"></i></a>
+  </nav>
 </div>
 
-<!-- gold circle -->
-<a class="gold" href="index.html#seats" id="gold"><b>チケット購入</b><span>こちらから</span><i class="arw"></i></a>
-
-<!-- ======== CENTER COLUMN ======== -->
-<main class="col" id="top">
-  <section class="hero hero--sub" data-fw-tap>
-    <i class="streak k1" aria-hidden="true"></i><i class="streak k2" aria-hidden="true"></i>
-    <div class="hero__in">
-      <p class="hero__en">ADD TO HOME SCREEN</p>
-      <h1 class="hero__logo hero__logo--sm">スマホへの追加方法</h1>
-    </div>
-    <svg class="wave" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 90 2, 170 4, 250 26 S 360 52, 400 38 L400 60 L0 60Z" fill="currentColor"/><path d="M0 34 C 100 10, 180 14, 260 36 S 360 58, 400 50" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="5"/></svg>
-  </section>
-
-  <section class="sec">
-    <p class="lead">このサイトはホーム画面に追加すると、アプリのように使えます。一度開いておけば、会場で電波がつながりにくいときもオフラインで情報を確認できます。<br>アプリストアからのダウンロード・会員登録は不要、無料です。</p>
+<main class="gd">
+  <header class="sh">
+    <span class="sh__no">Guide</span><span class="sh__en">Add to Home Screen</span>
+  </header>
+  <h1 class="gd__ttl">スマホへの追加方法</h1>
+  <p class="gd__lead">このサイトはホーム画面に追加すると、アプリのように使えます。一度開いておけば、会場で電波がつながりにくいときもオフラインで情報を確認できます。<br>アプリストアからのダウンロード・会員登録は不要、無料です。</p>
+  <div class="gd__st">
     <p class="offstat" id="offStatus" data-state="idle"><span></span><em id="offStatusText">オフライン保存を準備しています</em></p>
-    <div class="center"><button class="ulink ulink--btn" id="installBtn" hidden>ホーム画面に追加<i class="arw"></i></button></div>
-  </section>
+    <button class="tl tl--btn" id="installBtn" hidden>ホーム画面に追加<i class="ar"></i></button>
+  </div>
 
-  <section class="sec">
-    <header class="ttl"><h2><span class="ttl__en">iPhone</span><span class="ttl__ja">Safari推奨</span></h2></header>
-    <ol class="steps">
-      <li><span class="steps__n">STEP<b>1</b></span><p>Safariでこのサイトを開き、画面下の共有ボタンをタップ</p></li>
-      <li><span class="steps__n">STEP<b>2</b></span><p>メニューから「ホーム画面に追加」を選択</p><small>見つからない場合はメニューを下にスクロールしてください。</small></li>
-      <li><span class="steps__n">STEP<b>3</b></span><p>右上の「追加」をタップして完了</p><small>ホーム画面のアイコンから開いてください。</small></li>
+  <section class="gd__os gd__first">
+    <h2>iPhone<small>Safari推奨</small></h2>
+    <ol>
+      <li><b>01</b><p>Safariでこのサイトを開き、画面下の共有ボタンをタップ</p></li>
+      <li><b>02</b><p>メニューから「ホーム画面に追加」を選択</p><small>見つからない場合はメニューを下にスクロールしてください。</small></li>
+      <li><b>03</b><p>右上の「追加」をタップして完了</p><small>ホーム画面のアイコンから開いてください。</small></li>
     </ol>
   </section>
 
-  <section class="sec">
-    <header class="ttl"><h2><span class="ttl__en">Android</span><span class="ttl__ja">Chrome推奨</span></h2></header>
-    <ol class="steps">
-      <li><span class="steps__n">STEP<b>1</b></span><p>Chromeでこのサイトを開き、右上のメニュー（︙）をタップ</p></li>
-      <li><span class="steps__n">STEP<b>2</b></span><p>「アプリをインストール」または「ホーム画面に追加」を選択</p></li>
-      <li><span class="steps__n">STEP<b>3</b></span><p>「インストール」をタップして完了</p><small>ホーム画面のアイコンから開いてください。</small></li>
+  <section class="gd__os">
+    <h2>Android<small>Chrome推奨</small></h2>
+    <ol>
+      <li><b>01</b><p>Chromeでこのサイトを開き、右上のメニュー（︙）をタップ</p></li>
+      <li><b>02</b><p>「アプリをインストール」または「ホーム画面に追加」を選択</p></li>
+      <li><b>03</b><p>「インストール」をタップして完了</p><small>ホーム画面のアイコンから開いてください。</small></li>
     </ol>
   </section>
 
-  <section class="sec sec--notes">
-    <header class="ttl ttl--plain"><h2><span class="ttl__en">OFFLINE</span><span class="ttl__ja">オフラインで見られる情報</span></h2></header>
-    <ol class="notes">
-      <li>大会概要・席種・申込方法・販売情報・注意事項・よくあるご質問・お問い合わせ先をオフラインで確認できます。</li>
-      <li>オフライン保存には、オンラインの状態で一度サイトを開く必要があります。</li>
-      <li>チケットの購入・電子チケット（チケプラ）・会場マップPDFなど外部サイトはインターネット接続が必要です。</li>
-      <li>オンラインで開くと最新情報を自動で確認します。「サイトが新しくなりました」と表示されたら「更新」をタップしてください。</li>
-      <li>削除する場合は、ホーム画面のアイコンを長押しして削除してください。</li>
+  <section class="gd__os">
+    <h2>Offline<small>オフラインで見られる情報</small></h2>
+    <ol>
+      <li><b>01</b><p>大会概要・席種・申込方法・販売情報・注意事項・よくあるご質問・お問い合わせ先をオフラインで確認できます。</p></li>
+      <li><b>02</b><p>オフライン保存には、オンラインの状態で一度サイトを開く必要があります。</p></li>
+      <li><b>03</b><p>チケットの購入・電子チケット（チケプラ）・会場マップPDFなど外部サイトはインターネット接続が必要です。</p></li>
+      <li><b>04</b><p>オンラインで開くと最新情報を自動で確認します。「サイトが新しくなりました」と表示されたら「更新」をタップしてください。</p></li>
+      <li><b>05</b><p>削除する場合は、ホーム画面のアイコンを長押しして削除してください。</p></li>
     </ol>
-    <div class="center" style="margin-top:40px"><a class="ulink" href="index.html#seats">席種・お申込み<i class="arw"></i></a></div>
   </section>
 
-  <footer class="foot">
-    <p class="foot__en">BIWAKO FIREWORKS</p>
-    <p class="foot__logo">びわ湖大花火大会</p>
-    <p class="foot__year">2026</p>
-    <p class="foot__copy">© 2026 びわ湖大花火大会</p>
-  </footer>
+  <a class="btn" href="index.html#seats">席種・お申込み<i class="ar"></i></a>
 </main>
+
+<footer class="ft">
+  <p class="ft__mark">びわ湖大花火大会<span>2026</span></p>
+  <p class="ft__copy">© 2026 びわ湖大花火大会</p>
+</footer>
 
 <div class="netbadge" id="netbadge" role="status" hidden>オフライン表示中</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script src="js/fireworks.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
